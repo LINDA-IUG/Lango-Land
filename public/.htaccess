@@ -1,0 +1,8 @@
+RewriteEngine On
+
+# السماح بالوصول للملفات والمجلدات الحقيقية
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# توجيه كل شيء إلى index.php
+RewriteRule ^(.*)$ index.php [QSA,L]

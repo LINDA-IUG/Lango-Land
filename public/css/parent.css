@@ -1,0 +1,282 @@
+/* أنماط صفحات ولي الأمر */
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Main Container */
+.parent-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 64px;
+    max-width: 1400px;
+    width: 100%;
+   /* margin: 50px auto;*/
+    padding: 20px;
+}
+
+/* Header Buttons */
+.parent-header-buttons {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 22px;
+    width: 100%;
+    justify-content: center;
+}
+
+.parent-nav-button {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 16px;
+    gap: 10px;
+    height: 50px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition);
+    border: none;
+    font-family: 'Cairo';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--white);
+    text-decoration: none;
+}
+
+.parent-settings-button {
+    background: var(--gray-gradient);
+    width: 168px;
+}
+
+.parent-add-child-button {
+    background: var(--orange-gradient);
+    width: 168px;
+}
+
+.parent-my-children-button {
+    background: var(--gradient);
+    width: 160px;
+}
+
+.parent-nav-button:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+}
+
+/* Header Section */
+.parent-header-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    max-width: 900px;
+    text-align: center;
+}
+
+.parent-header-section h1 {
+    font-family: 'Cairo';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 150%;
+    color: #643C9A;
+    width: 100%;
+}
+
+.parent-header-section .subtitle {
+    font-family: 'Cairo';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 28px;
+    color: var(--gray-light);
+    width: 100%;
+}
+
+/* Cards Section */
+.parent-cards-section {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+    overflow-x: auto;
+    padding: 10px 0;
+}
+
+.parent-guide-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 25px 15px;
+    gap: 20px;
+    min-width: 280px;
+    max-width: 300px;
+    height: 420px;
+    background: var(--white);
+    box-shadow: 0px 0px 6px rgba(0, 0, 0, 0.25);
+    border-radius: 12px;
+    transition: var(--transition);
+    flex: 1;
+}
+
+.parent-guide-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-hover);
+}
+
+.parent-card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    height: 100%;
+}
+
+.parent-card-image {
+    width: 100%;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.parent-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.parent-card-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    flex-grow: 1;
+}
+
+.parent-card-title {
+    font-family: 'Cairo';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.4;
+    text-align: center;
+    color: var(--dark-purple);
+    width: 100%;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.parent-card-description {
+    font-family: 'Tajawal';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+    color: var(--gray-light);
+    width: 100%;
+    flex-grow: 1;
+}
+
+/* CTA Section */
+.parent-cta-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 36px 40px;
+    gap: 10px;
+    width: 100%;
+    max-width: 1060px;
+    height: 232px;
+    background: var(--purple-gradient);
+    border-radius: 16px;
+    margin-top: 20px;
+}
+
+.parent-cta-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px;
+    gap: 32px;
+    width: 100%;
+    height: 160px;
+}
+
+.parent-cta-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px;
+    gap: 18px;
+    width: 100%;
+    height: 78px;
+}
+
+.parent-cta-title {
+    font-family: 'Cairo';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 36px;
+    text-align: center;
+    color: var(--light-purple);
+    width: 100%;
+    height: 36px;
+}
+
+.parent-cta-subtitle {
+    font-family: 'Cairo';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    text-align: center;
+    color: var(--light-purple);
+    width: 100%;
+    height: 24px;
+}
+
+.parent-cta-button {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 16px;
+    gap: 10px;
+    width: 168px;
+    height: 50px;
+    background: var(--orange-gradient);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition);
+    border: none;
+    font-family: 'Cairo';
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--white);
+    text-decoration: none;
+}
+
+.parent-cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(255, 152, 0, 0.4);
+}

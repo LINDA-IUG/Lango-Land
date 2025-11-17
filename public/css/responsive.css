@@ -1,0 +1,259 @@
+/* التصميم المتجاوب */
+@media (max-width: 1200px) {
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .languages-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+    
+    .about-container {
+        flex-direction: column;
+    }
+    
+    .contact-container {
+        flex-direction: column;
+        gap: 60px;
+    }
+    
+    .auth-container {
+        flex-direction: column;
+        gap: 50px;
+        height: auto;
+    }
+    
+    .auth-right-section {
+        display: none;
+    }
+    
+    .auth-form-section {
+        width: 100%;
+        max-width: 500px;
+    }
+    
+    .auth-form-header, .auth-form-container, .auth-form-options, .auth-submit-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .languages-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .form-row {
+        flex-direction: column;
+    }
+    
+    .footer-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .hero-images {
+        display: none;
+    }
+    
+    .hero {
+        height: auto;
+        padding-bottom: 60px;
+    }
+    
+    .hero-content {
+        padding-top: 120px;
+    }
+    
+    .auth-form-options {
+        flex-direction: column;
+        gap: 15px;
+        height: auto;
+    }
+    
+    .form-row {
+        flex-direction: column;
+        gap: 20px;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .hero h1 {
+        font-size: 28px;
+    }
+    
+    .hero p {
+        font-size: 16px;
+    }
+    
+    .section-header h2 {
+        font-size: 24px;
+    }
+    
+    .contact-info h2 {
+        font-size: 36px;
+    }
+    
+    .auth-form-header h1 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .parent-cards-section {
+        justify-content: flex-start;
+        gap: 15px;
+    }
+    
+    .parent-guide-card {
+        min-width: 260px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .parent-container {
+        gap: 50px;
+    }
+    
+    .parent-header-section h1 {
+        font-size: 28px;
+    }
+    
+    .parent-header-section .subtitle {
+        font-size: 18px;
+    }
+    
+    .parent-cta-section {
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .parent-header-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .parent-nav-button {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .parent-cards-section {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        padding-bottom: 20px;
+    }
+    
+    .parent-guide-card {
+        min-width: 280px;
+        flex-shrink: 0;
+        height: 400px;
+    }
+    
+    .parent-header-section h1 {
+        font-size: 24px;
+    }
+    
+    .parent-header-section .subtitle {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    
+    .parent-cta-title {
+        font-size: 24px;
+    }
+    
+    .parent-cta-subtitle {
+        font-size: 14px;
+    }
+    .overlay-blur-1,
+    .overlay-blur-2,
+    .overlay-blur-3,
+    .overlay-blur-4 {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .parent-guide-card {
+        height: 380px;
+        padding: 20px 15px;
+    }
+    
+    .parent-card-image {
+        height: 160px;
+    }
+    
+    .parent-cta-section {
+        height: auto;
+        padding: 20px 15px;
+    }
+    
+    .parent-cta-content {
+        gap: 20px;
+    }
+}
+/* Responsive Design for Settings */
+@media (max-width: 768px) {
+    .settings-container {
+        padding: 20px;
+        margin: 20px;
+    }
+    
+    .settings-field-row {
+        flex-direction: column;
+        gap: 20px;
+        height: auto;
+    }
+    
+    .settings-input-field {
+        width: 100%;
+    }
+    
+    .user-name {
+        font-size: 24px;
+    }
+    
+    .settings-overlay-1,
+    .settings-overlay-2,
+    .settings-overlay-3,
+    .settings-overlay-4 {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .settings-container {
+        padding: 15px;
+    }
+    
+    .user-name {
+        font-size: 20px;
+    }
+    
+    .settings-header {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+}
